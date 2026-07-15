@@ -1,4 +1,4 @@
 # python_problem2
 Exaplanation
 ## mathrdology
-jThis is how do it
+This is how do it
